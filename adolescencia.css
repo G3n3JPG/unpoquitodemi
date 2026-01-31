@@ -1,0 +1,40 @@
+.menu{
+    list-style: none;
+    padding: 0%;/*para que se alinie*/
+    margin: 0;
+    background: #eb486b;/*fondo del texto*/
+    display: flex;/*para que se vea horizontal*/
+}
+.menu >li{
+    position: relative;
+}
+.menu a{
+    display: block;/*para que se hagan cuadritos*/
+    padding: 15px 20px;/*tamaño del cuadrito*/
+    color: rgb(136, 240, 209);/*color de letra*/
+    text-decoration: none;
+}
+.menu a:hover{
+    background: #ffef16;
+    color: black;
+}
+.submenu{
+    list-style: none;/*le quita viñetas*/
+    padding: 0%;
+    margin: 0%;/*para quitar el interlineado*/
+    position: absolute;/*manda el subtexto para atras y no se vé*/
+    top: 100;
+    left: 0;
+    background: #ee8c0d;
+    display: none;
+    min-width: 160px;
+}
+.submenu li a{
+    padding: 12px;
+}
+.menu li:hover .submenu{
+    display: block;
+}
+h7{
+    color: rgb(0, 0, 0);
+}

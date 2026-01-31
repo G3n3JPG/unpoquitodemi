@@ -1,0 +1,42 @@
+body{
+    background-color: rgb(150, 98, 233);
+    font-family: Georgia, 'Times New Roman', Times, serif;/*tipom de funte*/
+}
+h1{
+    font-family:'Dancing Script';/*tipo de fuente sacada de google fonds*/
+    text-align: center;/*donde poner el titulo*/
+    color: blueviolet;/*color de letra*/
+    font-size: 40px;
+}
+ul{
+
+    background-color: aquamarine;
+    width: fit-content;/*que se ajuste al texto*/
+    padding-right: 10px;
+    padding-left: 40px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    border-radius: 15%;/*que tan redonda la forma*/
+    color: darkgreen;
+}
+ul:hover{/*hover es para cuando pase el cursor por ahi*/
+    background-color: cornflowerblue;
+    color: blueviolet;
+}
+table{
+    margin: auto;
+    border: 1px solid burlywood;/*1px para el grosor de la linea, solid para que sea una linea solida o lisa sin puntear y el color de la linea*/
+    border-collapse: collapse;/*sirve para contraer los renglones de la tabla*/
+}
+th{
+    background-color: rgb(202, 130, 250);
+}
+td{
+    background-color: rgb(68, 175, 247);
+}
+img{
+    border-radius: 40%;
+}
+a:hover{
+    color: darkgoldenrod;
+}
